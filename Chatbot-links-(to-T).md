@@ -22,3 +22,5 @@
 > Keras chatbot https://github.com/oswaldoludwig/Seq2seq-Chatbot-for-Keras
 > 
 > Adit has a lot of great guides on his blog, not sure if this is the setup you're interested in but take a look https://adeshpande3.github.io/adeshpande3.github.io/How-I-Used-Deep-Learning-to-Train-a-Chatbot-to-Talk-Like-Me
+
+Forgot to add see also https://github.com/topics/chatbot
