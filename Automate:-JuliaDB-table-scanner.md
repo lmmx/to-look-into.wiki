@@ -1,0 +1,3 @@
+- db (JuliaDB?) to start collecting these entity tables
+  - gh > tag, list of repos (when created/updated)
+  - language/pkg graph
