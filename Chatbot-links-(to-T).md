@@ -27,4 +27,4 @@ Forgot to add see also https://github.com/topics/chatbot
 
 Later found:
 
-- https://m.youtube.com/watch?v=NqLmBvFKgbw
+- Bobby Filar @ PyData DC 2016 https://youtube.com/watch?v=NqLmBvFKgbw
