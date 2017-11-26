@@ -28,3 +28,4 @@ Forgot to add see also https://github.com/topics/chatbot
 Later found:
 
 - Bobby Filar @ PyData DC 2016 https://youtube.com/watch?v=NqLmBvFKgbw
+- ? https://youtu.be/dvOnYLDg8_Y
