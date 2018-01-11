@@ -1,0 +1,1 @@
+- solution to 'typo' resolution would be a 2 stage net, first stage classifying second stage redirecting [i.e. learning likely near-misses/frequent 'typos']
